@@ -35,22 +35,19 @@ BMW-Website/
 2. Open `index.html` in your browser.
 
 
-# 📖 Learning Experience
+## 📖 Learning Experience
 
 This project gave me hands-on experience with:
 
-Structuring a webpage with semantic HTML
+- Structuring a webpage with **semantic HTML**
+- Styling and layouts using **CSS**
+- Basics of **responsive design**
 
-Styling and layouts using CSS
+It was my **first step into web development**, and it motivated me to continue learning frontend technologies.
 
-Basics of responsive design
 
-It was my first step into web development, and it motivated me to continue learning frontend technologies.
+## 📌 Future Improvements
 
-📌 Future Improvements
-
-Add JavaScript for interactivity (sliders, animations)
-
-Make it fully responsive for all devices
-
-Add more BMW models and details
+- Add **JavaScript** for interactivity (sliders, animations)  
+- Make it fully **responsive** for all devices  
+- Add more **BMW models and details**
